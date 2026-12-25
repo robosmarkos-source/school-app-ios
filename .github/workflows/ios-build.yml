@@ -12,7 +12,7 @@ jobs:
       - run: npm ci && npx cap sync ios
       - run: |
           xcodebuild \
-            -workspace ios/App/App.xcworkspace \
+            -project ios/App/App.xcodeproj \
             -scheme App \
             -configuration Release \
             -sdk iphoneos \
