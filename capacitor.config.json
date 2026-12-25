@@ -1,0 +1,9 @@
+{
+  "appId": "com.schoolapp.client",
+  "appName": "School App",
+  "webDir": "dist",
+  "server": {
+    "url": "https://merdasaran.com",
+    "cleartext": false
+  }
+}
