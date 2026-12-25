@@ -18,3 +18,8 @@ jobs:
             -sdk iphoneos \
             CODE_SIGNING_ALLOWED=NO \
             build
+      - name: Upload iOS build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ios-app-build
+          path: ~/Library/Developer/Xcode/DerivedData/App-*/Build/Products/Release-iphoneos/App.app
